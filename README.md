@@ -1,6 +1,6 @@
 # jeu-endless-3D
 
-**Néo Runner** est un jeu d’arcade original inspiré du genre endless runner, avec une cité néon en perspective 3D, des obstacles, des pièces et des effets visuels. Tous les graphismes sont dessinés en code : aucun asset externe n’est nécessaire.
+**City Runner** est un jeu d’arcade original inspiré du genre endless runner, avec une ville cartoon ensoleillée en perspective 3D, des rails, des trains colorés, des obstacles, des pièces et des effets visuels. Tous les graphismes sont dessinés en code : aucun asset externe n’est nécessaire.
 
 ## Lancer le jeu
 
